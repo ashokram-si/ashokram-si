@@ -62,7 +62,7 @@
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10394">#10394</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | File uploads crashed on a size that wasn&#x27;t a number and accepted zero or negative sizes; eight upload… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10393">#10393</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Work item exports listed people who had been removed as assignees, and someone removed and added again… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 
-<details><summary><b>Merged</b> · 27</summary>
+<details><summary><b>Merged</b> · 28</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -71,6 +71,7 @@
 | <b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6644">#6644</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Memo previews and titles showed markdown escapes and HTML entities as typed (Tom \&amp; Jerry, &amp;amp;); they… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑25 |
 | <img src="assets/logos/biomejs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Biome</b><br><sub><a href="https://github.com/biomejs/biome/pull/13098">#13098</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | useThisInClassMethods reported a method whose only this is in a parameter&#x27;s default value; parameters… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑11 |
 | <img src="assets/logos/biomejs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Biome</b><br><sub><a href="https://github.com/biomejs/biome/pull/13097">#13097</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | noUnknownTypeSelector reported the selectedcontent element of customizable &lt;select&gt; as unknown; the… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑11 |
+| <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11707">#11707</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | An expression index naming its column with the table broke DELETE and UPDATE that alias the table… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑11 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11705">#11705</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | An INSERT ... ON CONFLICT DO UPDATE with ascending keys could update a row twice or panic, because the… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑11 |
 | <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/5766">#5766</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Turning off Check spelling as you type didn&#x27;t last: it stayed on in the other open documents and could… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑06 |
 | <img src="assets/logos/biomejs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Biome</b><br><sub><a href="https://github.com/biomejs/biome/pull/12983">#12983</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The SCSS formatter turned -#{$s} -#{$s} into -#{$s} - #{$s}, which Sass compiles to invalid CSS; a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑06 |
@@ -96,7 +97,7 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 48</summary>
+<details><summary><b>In Review</b> · 47</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -116,7 +117,6 @@
 | <img src="assets/logos/storytold-gridcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>GridCraft</b><br><sub><a href="https://github.com/storytold/gridcraft/pull/4467">#4467</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A sheet name of 16 emoji passed the 31-character check but made an XLSX that Excel refuses, because… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑18 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/12026">#12026</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | tursopg dropped nothing and reported success for DROP TYPE IF EXISTS int4; built-in types are now… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑18 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11708">#11708</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | tursopg read &#x27;\x0aff&#x27;::bytea as the bytes of the text and refused text in a bytea column; bytea now… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
-| <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11707">#11707</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | An expression index naming its column with the table broke DELETE and UPDATE that alias the table… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11706">#11706</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | ALTER TABLE ... DROP COLUMN of a missing column panicked on a table with no columns and gave the wrong… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29313">#29313</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Lowering object rest in for (var { a, ...b } of c) made a and b block-scoped, so reading them after the… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29312">#29312</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | getter-return skipped TypeScript files, so a property descriptor getter (Object.defineProperty) that… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
@@ -189,11 +189,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [Why Biome called the selectedcontent element unknown](https://ashokramsi.hashnode.dev/biome-selectedcontent)
+- [Biome said a method never used this, but its default parameter did](https://ashokramsi.hashnode.dev/biome-this-in-parameter-defaults)
 - [How one bad timezone string could stop Rerun's scheduler](https://ashokramsi.hashnode.dev/rerun-timezone-routines)
 - [Why Knip reported Mastra's agent and tool files as unused](https://ashokramsi.hashnode.dev/knip-mastra-plugin)
 - [How I added dilation to average pooling in Burn](https://ashokramsi.hashnode.dev/burn-avg-pool-dilation)
-- [Why Grafana table gauge bars didn't match their values](https://ashokramsi.hashnode.dev/grafana-tableng-alignment)
-- [Why quarkus:dev ignored gRPC settings in application.properties](https://ashokramsi.hashnode.dev/quarkus-dev-mode-goal-order)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 

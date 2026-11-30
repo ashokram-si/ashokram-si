@@ -12,8 +12,8 @@
 <text x="94.0" y="44.0" font-size="22" font-weight="700" fill="#2B2C30" clip-path="url(#twriting9444)">WRITING</text>
 <rect x="192.4" y="26.4" width="12.1" height="22.0" fill="#F6CD4C" class="blink">
   <animate attributeName="opacity" values="0;0;1" begin="0s" dur="0.47s" keyTimes="0;0.979;1" fill="freeze"/></rect>
-<line x1="218" y1="36.0" x2="1199" y2="36.0" stroke="#66676D" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="3 7">
-  <animate attributeName="x2" values="218;218;1199" begin="0s" dur="1.50s" keyTimes="0;0.400;1" fill="freeze"/>
+<line x1="218" y1="36.0" x2="1192" y2="36.0" stroke="#66676D" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="3 7">
+  <animate attributeName="x2" values="218;218;1192" begin="0s" dur="1.50s" keyTimes="0;0.400;1" fill="freeze"/>
   <animate attributeName="stroke-dashoffset" values="0;-20" dur="1s" repeatCount="indefinite"/></line>
-<text x="1274" y="41.0" text-anchor="end" font-size="13" fill="#66676D">8 posts</text>
+<text x="1274" y="41.0" text-anchor="end" font-size="13" fill="#66676D">10 posts</text>
 </svg>
