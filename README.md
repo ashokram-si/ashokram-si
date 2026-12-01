@@ -7,6 +7,8 @@
 <picture><source media="(max-width: 700px)" srcset="assets/h-01-m.svg"><img src="assets/h-01.svg" width="100%" alt="01 Contributor to"></picture>
 
 <p>
+<a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-langgenius-dify.svg" width="32%" alt="Dify"></a>
+<a href="https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-mintplex-labs-anything-llm.svg" width="32%" alt="AnythingLLM"></a>
 <a href="https://github.com/storytold/craft-libs/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
 <a href="https://github.com/usememos/memos/graphs/contributors"><img src="assets/tile-usememos-memos.svg" width="32%" alt="memos"></a>
 <a href="https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-tryghost-ghost.svg" width="32%" alt="Ghost"></a>
@@ -53,14 +55,14 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
+| <b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
 | <b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6666">#6666</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The upgrade step that rebuilds every memo could skip one when a memo was deleted while it listed them… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6667">#6667</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Inline code written over two lines kept the line break in memo previews and titles; it now reads as a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6644">#6644</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Memo previews and titles showed markdown escapes and HTML entities as typed (Tom \&amp; Jerry, &amp;amp;); they… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑25 |
 | <b>Ghost</b><br><sub><a href="https://github.com/TryGhost/Ghost/pull/33288">#33288</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Signup cards created from HTML (Admin API, imports) lost their disclaimer and showed the subheader in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑25 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10395">#10395</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Updating a work item, cycle, module, state or label could give it the same external id and source as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
-| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10394">#10394</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | File uploads crashed on a size that wasn&#x27;t a number and accepted zero or negative sizes; eight upload… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
-| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10393">#10393</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Work item exports listed people who had been removed as assignees, and someone removed and added again… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 
 <details><summary><b>Merged</b> · 28</summary>
 
@@ -97,10 +99,12 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 47</summary>
+<details><summary><b>In Review</b> · 49</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
+| <b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
 | <b>Ghost</b><br><sub><a href="https://github.com/TryGhost/Ghost/pull/33288">#33288</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Signup cards created from HTML (Admin API, imports) lost their disclaimer and showed the subheader in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑25 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10395">#10395</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Updating a work item, cycle, module, state or label could give it the same external id and source as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
@@ -165,7 +169,7 @@
 
 </details>
 
-<sub>The latest 8 of 82, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 84, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
@@ -177,7 +181,7 @@
 - **Developer tooling:** [Tauri](https://github.com/tauri-apps/tauri) · [oxc](https://github.com/oxc-project/oxc) · [Deno](https://github.com/denoland/deno) · [Mantine](https://github.com/mantinedev/mantine) · [Strapi](https://github.com/strapi/strapi) · [Knip](https://github.com/webpro-nl/knip) · [Prettier](https://github.com/prettier/prettier) · [Leptos](https://github.com/leptos-rs/leptos) · [Hugo](https://github.com/gohugoio/hugo) · [Quarkus](https://github.com/quarkusio/quarkus) · [Julia](https://github.com/JuliaLang/julia)
 - **AI agents &amp; LLM tooling:** [goose](https://github.com/aaif-goose/goose) · [promptfoo](https://github.com/promptfoo/promptfoo) · [crewAI](https://github.com/crewAIInc/crewAI) · [Haystack](https://github.com/deepset-ai/haystack) · [LocalAI](https://github.com/mudler/LocalAI) · [Phoenix](https://github.com/Arize-ai/phoenix) · [Burn](https://github.com/tracel-ai/burn)
 - **Data &amp; infrastructure:** [Turso](https://github.com/tursodatabase/turso) · [Valkey](https://github.com/valkey-io/valkey) · [Dapr](https://github.com/dapr/dapr) · [Meltano](https://github.com/meltano/meltano) · [marimo](https://github.com/marimo-team/marimo) · [PostHog](https://github.com/PostHog/posthog) · [Vector](https://github.com/vectordotdev/vector)
-- **Product apps:** [Plane](https://github.com/makeplane/plane) · [memos](https://github.com/usememos/memos) · [Ghost](https://github.com/TryGhost/Ghost)
+- **Product apps:** [Plane](https://github.com/makeplane/plane) · [memos](https://github.com/usememos/memos) · [Ghost](https://github.com/TryGhost/Ghost) · [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) · [Dify](https://github.com/langgenius/dify)
 
 </details>
 
@@ -189,11 +193,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [Why CADCraft's SVG import ignored the transform on a shape](https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform)
 - [Why Biome called the selectedcontent element unknown](https://ashokramsi.hashnode.dev/biome-selectedcontent)
 - [Biome said a method never used this, but its default parameter did](https://ashokramsi.hashnode.dev/biome-this-in-parameter-defaults)
 - [How one bad timezone string could stop Rerun's scheduler](https://ashokramsi.hashnode.dev/rerun-timezone-routines)
 - [Why Knip reported Mastra's agent and tool files as unused](https://ashokramsi.hashnode.dev/knip-mastra-plugin)
-- [How I added dilation to average pooling in Burn](https://ashokramsi.hashnode.dev/burn-avg-pool-dilation)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
