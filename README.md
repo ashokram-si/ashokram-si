@@ -56,6 +56,7 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
@@ -63,7 +64,6 @@
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6666">#6666</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The upgrade step that rebuilds every memo could skip one when a memo was deleted while it listed them… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6667">#6667</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Inline code written over two lines kept the line break in memo previews and titles; it now reads as a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6644">#6644</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Memo previews and titles showed markdown escapes and HTML entities as typed (Tom \&amp; Jerry, &amp;amp;); they… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑25 |
-| <img src="assets/logos/TryGhost.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Ghost</b><br><sub><a href="https://github.com/TryGhost/Ghost/pull/33288">#33288</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Signup cards created from HTML (Admin API, imports) lost their disclaimer and showed the subheader in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑25 |
 
 <details><summary><b>Merged</b> · 28</summary>
 
@@ -100,10 +100,11 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 50</summary>
+<details><summary><b>In Review</b> · 51</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
@@ -171,7 +172,7 @@
 
 </details>
 
-<sub>The latest 8 of 85, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 86, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
