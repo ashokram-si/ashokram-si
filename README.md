@@ -7,6 +7,7 @@
 <picture><source media="(max-width: 700px)" srcset="assets/h-01-m.svg"><img src="assets/h-01.svg" width="100%" alt="01 Contributor to"></picture>
 
 <p>
+<a href="https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-anicraft.svg" width="32%" alt="AniCraft"></a>
 <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-langgenius-dify.svg" width="32%" alt="Dify"></a>
 <a href="https://github.com/Mintplex-Labs/anything-llm/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-mintplex-labs-anything-llm.svg" width="32%" alt="AnythingLLM"></a>
 <a href="https://github.com/storytold/craft-libs/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
@@ -55,6 +56,7 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
@@ -62,7 +64,6 @@
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6667">#6667</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Inline code written over two lines kept the line break in memo previews and titles; it now reads as a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6644">#6644</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Memo previews and titles showed markdown escapes and HTML entities as typed (Tom \&amp; Jerry, &amp;amp;); they… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑25 |
 | <img src="assets/logos/TryGhost.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Ghost</b><br><sub><a href="https://github.com/TryGhost/Ghost/pull/33288">#33288</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Signup cards created from HTML (Admin API, imports) lost their disclaimer and showed the subheader in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑25 |
-| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10395">#10395</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Updating a work item, cycle, module, state or label could give it the same external id and source as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 
 <details><summary><b>Merged</b> · 28</summary>
 
@@ -99,10 +100,11 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 49</summary>
+<details><summary><b>In Review</b> · 50</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
@@ -169,7 +171,7 @@
 
 </details>
 
-<sub>The latest 8 of 84, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 85, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
@@ -177,7 +179,7 @@
 
 <details><summary>Project links</summary>
 
-- **Creative apps in Rust (ArtCraft):** [PhotoCraft](https://github.com/storytold/photocraft) · [VectorCraft](https://github.com/storytold/vectorcraft) · [FilmCraft](https://github.com/storytold/filmcraft) · [EffectCraft](https://github.com/storytold/effectcraft) · [LightCraft](https://github.com/storytold/lightcraft) · [PDFCraft](https://github.com/storytold/pdfcraft) · [WordCraft](https://github.com/storytold/wordcraft) · [GridCraft](https://github.com/storytold/gridcraft) · [DeckCraft](https://github.com/storytold/deckcraft) · [DesignCraft](https://github.com/storytold/designcraft) · [CADCraft](https://github.com/storytold/cadcraft) · [FigCraft](https://github.com/storytold/figcraft) · [SoundCraft](https://github.com/storytold/soundcraft) · [Craft Launcher](https://github.com/storytold/craft-launcher) · [craft-libs](https://github.com/storytold/craft-libs)
+- **Creative apps in Rust (ArtCraft):** [PhotoCraft](https://github.com/storytold/photocraft) · [AniCraft](https://github.com/storytold/anicraft) · [VectorCraft](https://github.com/storytold/vectorcraft) · [FilmCraft](https://github.com/storytold/filmcraft) · [EffectCraft](https://github.com/storytold/effectcraft) · [LightCraft](https://github.com/storytold/lightcraft) · [PDFCraft](https://github.com/storytold/pdfcraft) · [WordCraft](https://github.com/storytold/wordcraft) · [GridCraft](https://github.com/storytold/gridcraft) · [DeckCraft](https://github.com/storytold/deckcraft) · [DesignCraft](https://github.com/storytold/designcraft) · [CADCraft](https://github.com/storytold/cadcraft) · [FigCraft](https://github.com/storytold/figcraft) · [SoundCraft](https://github.com/storytold/soundcraft) · [Craft Launcher](https://github.com/storytold/craft-launcher) · [craft-libs](https://github.com/storytold/craft-libs)
 - **Developer tooling:** [Tauri](https://github.com/tauri-apps/tauri) · [oxc](https://github.com/oxc-project/oxc) · [Deno](https://github.com/denoland/deno) · [Mantine](https://github.com/mantinedev/mantine) · [Strapi](https://github.com/strapi/strapi) · [Knip](https://github.com/webpro-nl/knip) · [Prettier](https://github.com/prettier/prettier) · [Leptos](https://github.com/leptos-rs/leptos) · [Hugo](https://github.com/gohugoio/hugo) · [Quarkus](https://github.com/quarkusio/quarkus) · [Julia](https://github.com/JuliaLang/julia)
 - **AI agents &amp; LLM tooling:** [goose](https://github.com/aaif-goose/goose) · [promptfoo](https://github.com/promptfoo/promptfoo) · [crewAI](https://github.com/crewAIInc/crewAI) · [Haystack](https://github.com/deepset-ai/haystack) · [LocalAI](https://github.com/mudler/LocalAI) · [Phoenix](https://github.com/Arize-ai/phoenix) · [Burn](https://github.com/tracel-ai/burn)
 - **Data &amp; infrastructure:** [Turso](https://github.com/tursodatabase/turso) · [Valkey](https://github.com/valkey-io/valkey) · [Dapr](https://github.com/dapr/dapr) · [Meltano](https://github.com/meltano/meltano) · [marimo](https://github.com/marimo-team/marimo) · [PostHog](https://github.com/PostHog/posthog) · [Vector](https://github.com/vectordotdev/vector)
