@@ -100,7 +100,7 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 51</summary>
+<details><summary><b>In Review</b> · 50</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -127,7 +127,6 @@
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11706">#11706</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | ALTER TABLE ... DROP COLUMN of a missing column panicked on a table with no columns and gave the wrong… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29313">#29313</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Lowering object rest in for (var { a, ...b } of c) made a and b block-scoped, so reading them after the… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29312">#29312</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | getter-return skipped TypeScript files, so a property descriptor getter (Object.defineProperty) that… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
-| <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29311">#29311</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The minifier folded &#x27;aaaaaaa&#x27;.replaceAll(&#x27;a&#x27;, &#x27;aaaaaaa&#x27;) into a 49-character literal, longer than the… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29310">#29310</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | require-mock-type-parameters reported vi.fn(impl) even when the implementation is typed and Vitest… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29309">#29309</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The consistent-test-it fix renamed an imported it to an unbound test, breaking files with Vitest… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29308">#29308</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Chained Tester::expect_fix calls replaced each other, so four linter tests only ran their last list of… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑11 |
@@ -158,13 +157,14 @@
 
 </details>
 
-<details><summary><b>Closed</b> · 7</summary>
+<details><summary><b>Closed</b> · 8</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11710">#11710</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | CREATE SEQUENCE ... START 1.5 or a value past bigint gave &quot;not supported&quot;; sequence options are now… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11709">#11709</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | In tursopg, a cast to a type that doesn&#x27;t exist (&#x27;q&#x27;::nosuch) gave 0; it now fails with PostgreSQL&#x27;s… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
 | <img src="assets/logos/storytold-craft-launcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Craft Launcher</b><br><sub><a href="https://github.com/storytold/craft-launcher/pull/1405">#1405</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Grid cards ran text under the action row when a description wrapped, and cut long bylines at the card… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
+| <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/29311">#29311</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The minifier folded &#x27;aaaaaaa&#x27;.replaceAll(&#x27;a&#x27;, &#x27;aaaaaaa&#x27;) into a 49-character literal, longer than the… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
 | <img src="assets/logos/leptos-rs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Leptos</b><br><sub><a href="https://github.com/leptos-rs/leptos/pull/4974">#4974</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Islands never hydrated on a page whose main thread never goes idle: island_script.js waited on… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑10‑27 |
 | <img src="assets/logos/gohugoio.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Hugo</b><br><sub><a href="https://github.com/gohugoio/hugo/pull/15488">#15488</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Tailwind @import &quot;./x.css&quot; failed with disableInlineImports: the CSS goes to the CLI on stdin, so… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑10‑27 |
 | <img src="assets/logos/storytold-craft-launcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Craft Launcher</b><br><sub><a href="https://github.com/storytold/craft-launcher/pull/912">#912</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Security: the macOS install check could follow a planted symlink and empty another file. It now probes… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑10‑26 |
@@ -196,11 +196,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [A per file pixel budget for images inside EMF and WMF files](https://ashokramsi.hashnode.dev/vectorcraft-bitmap-budget)
 - [Why CADCraft's SVG import ignored the transform on a shape](https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform)
 - [Why Biome called the selectedcontent element unknown](https://ashokramsi.hashnode.dev/biome-selectedcontent)
 - [Biome said a method never used this, but its default parameter did](https://ashokramsi.hashnode.dev/biome-this-in-parameter-defaults)
 - [How one bad timezone string could stop Rerun's scheduler](https://ashokramsi.hashnode.dev/rerun-timezone-routines)
-- [Why Knip reported Mastra's agent and tool files as unused](https://ashokramsi.hashnode.dev/knip-mastra-plugin)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
