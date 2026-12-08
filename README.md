@@ -197,11 +197,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [A missing movie in SoundCraft now shows as offline, and its path stays put](https://ashokramsi.hashnode.dev/soundcraft-missing-movie)
+- [A refused MIDI file still left tracks behind in SoundCraft](https://ashokramsi.hashnode.dev/soundcraft-midi-check)
 - [Gradient presets in VectorCraft that keep your gradient's placement](https://ashokramsi.hashnode.dev/vectorcraft-gradient-presets)
 - [EffectCraft can now render Targa (.tga) image sequences](https://ashokramsi.hashnode.dev/effectcraft-targa-export)
 - [PhotoCraft now shows how big a JPEG will be before you save it](https://ashokramsi.hashnode.dev/photocraft-jpeg-file-size)
-- [A per file pixel budget for images inside EMF and WMF files](https://ashokramsi.hashnode.dev/vectorcraft-bitmap-budget)
-- [Why CADCraft's SVG import ignored the transform on a shape](https://ashokramsi.hashnode.dev/cadcraft-svg-shape-transform)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
