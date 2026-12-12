@@ -26,7 +26,7 @@
 <a href="https://github.com/storytold/cadcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-cadcraft.svg" width="32%" alt="CADCraft"></a>
 <a href="https://github.com/storytold/pdfcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-pdfcraft.svg" width="32%" alt="PdfCraft"></a>
 <a href="https://github.com/rerun-build/rerun/graphs/contributors"><img src="assets/tile-rerun-build-rerun.svg" width="32%" alt="Rerun"></a>
-<a href="https://github.com/storytold/figcraft/graphs/contributors"><img src="assets/tile-storytold-figcraft.svg" width="32%" alt="FigCraft"></a>
+<a href="https://github.com/storytold/figcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-figcraft.svg" width="32%" alt="FigCraft"></a>
 <a href="https://github.com/storytold/soundcraft/graphs/contributors"><img src="assets/tile-storytold-soundcraft.svg" width="32%" alt="SoundCraft"></a>
 <a href="https://github.com/storytold/vectorcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-vectorcraft.svg" width="32%" alt="VectorCraft"></a>
 <a href="https://github.com/storytold/designcraft/graphs/contributors"><img src="assets/tile-storytold-designcraft.svg" width="32%" alt="DesignCraft"></a>
@@ -65,7 +65,7 @@
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6666">#6666</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The upgrade step that rebuilds every memo could skip one when a memo was deleted while it listed them… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 
-<details><summary><b>Merged</b> · 33</summary>
+<details><summary><b>Merged</b> · 34</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -87,6 +87,7 @@
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/2602">#2602</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | SVG import ignored a transform written on a shape itself, so a moved, rotated or skewed rectangle… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑01 |
 | <img src="assets/logos/storytold-soundcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>SoundCraft</b><br><sub><a href="https://github.com/storytold/soundcraft/pull/1205">#1205</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A recorded take longer than the program could read back (about 47 min of stereo at 192 kHz) stayed on… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑30 |
 | <img src="assets/logos/storytold-vectorcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>VectorCraft</b><br><sub><a href="https://github.com/storytold/vectorcraft/pull/4701">#4701</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | Gradient panel presets: a Presets menu applies a built-in or saved gradient to the selection, keeping… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑30 |
+| <img src="assets/logos/storytold-vectorcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>VectorCraft</b><br><sub><a href="https://github.com/storytold/vectorcraft/pull/4627">#4627</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Added my real name to the project&#x27;s contributors list (contributors/people.toml), so the About window… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑29 |
 | <img src="assets/logos/storytold-designcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>DesignCraft</b><br><sub><a href="https://github.com/storytold/designcraft/pull/1938">#1938</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | Cmd-click with the Selection tool selects the object behind; each further click goes one deeper and… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑28 |
 | <img src="assets/logos/storytold-effectcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>EffectCraft</b><br><sub><a href="https://github.com/storytold/effectcraft/pull/2550">#2550</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a shape&#x27;s Rectangle and Ellipse Size get the Constrain Proportions chain, off by default | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑28 |
 | <img src="assets/logos/storytold-photocraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>PhotoCraft</b><br><sub><a href="https://github.com/storytold/photocraft/pull/9952">#9952</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | JPEG Options shows how big the file will be, updating as quality and format change | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑28 |
@@ -174,7 +175,7 @@
 
 </details>
 
-<sub>The latest 8 of 88, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 89, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
