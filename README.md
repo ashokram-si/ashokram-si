@@ -56,6 +56,7 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10619">#10619</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10618">#10618</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | &quot;Mark all as read&quot; in the inbox with Subscribed (or more than one type) selected marked every… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10617">#10617</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10616">#10616</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Deleting a cycle or module removed only your own favorite of it, leaving other members a favorite of… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
@@ -63,7 +64,6 @@
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/816">#816</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | Alt-click a layer&#x27;s eye, padlock or outline button to hide, lock or outline every other layer at once… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑03 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
-| <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
 
 <details><summary><b>Merged</b> · 34</summary>
 
@@ -106,10 +106,11 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 48</summary>
+<details><summary><b>In Review</b> · 49</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10619">#10619</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10618">#10618</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | &quot;Mark all as read&quot; in the inbox with Subscribed (or more than one type) selected marked every… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10617">#10617</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10616">#10616</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Deleting a cycle or module removed only your own favorite of it, leaving other members a favorite of… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
@@ -178,7 +179,7 @@
 
 </details>
 
-<sub>The latest 8 of 92, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 93, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
