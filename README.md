@@ -203,11 +203,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [DesignCraft now shows where the pages of a spread meet](https://ashokramsi.hashnode.dev/designcraft-spread-spine)
 - [Mouse side buttons (4 and 5) now pan the canvas in FigCraft](https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons)
 - [Why spell check kept turning itself back on in WordCraft](https://ashokramsi.hashnode.dev/wordcraft-spelling-setting)
 - [A missing movie in SoundCraft now shows as offline, and its path stays put](https://ashokramsi.hashnode.dev/soundcraft-missing-movie)
 - [A refused MIDI file still left tracks behind in SoundCraft](https://ashokramsi.hashnode.dev/soundcraft-midi-check)
-- [Gradient presets in VectorCraft that keep your gradient's placement](https://ashokramsi.hashnode.dev/vectorcraft-gradient-presets)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
