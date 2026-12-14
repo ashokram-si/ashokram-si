@@ -33,7 +33,7 @@
 <a href="https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-deckcraft.svg" width="32%" alt="DeckCraft"></a>
 <a href="https://github.com/grafana/grafana/commits?author=ashokram-si"><img src="assets/tile-grafana-grafana.svg" width="32%" alt="Grafana"></a>
 <a href="https://github.com/storytold/effectcraft/graphs/contributors"><img src="assets/tile-storytold-effectcraft.svg" width="32%" alt="EffectCraft"></a>
-<a href="https://github.com/storytold/photocraft/commits?author=ashokram-si"><img src="assets/tile-storytold-photocraft.svg" width="32%" alt="PhotoCraft"></a>
+<a href="https://github.com/storytold/photocraft/graphs/contributors"><img src="assets/tile-storytold-photocraft.svg" width="32%" alt="PhotoCraft"></a>
 <a href="https://github.com/tauri-apps/tauri/commits?author=ashokram-si"><img src="assets/tile-tauri-apps-tauri.svg" width="32%" alt="Tauri"></a>
 <a href="https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-ggml-org-llama-cpp.svg" width="32%" alt="llama.cpp"></a>
 <a href="https://github.com/webpro-nl/knip/commits?author=ashokram-si"><img src="assets/tile-webpro-nl-knip.svg" width="32%" alt="Knip"></a>
@@ -65,7 +65,7 @@
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 
-<details><summary><b>Merged</b> · 34</summary>
+<details><summary><b>Merged</b> · 35</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -103,10 +103,11 @@
 | <img src="assets/logos/storytold-effectcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>EffectCraft</b><br><sub><a href="https://github.com/storytold/effectcraft/pull/2476">#2476</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | the Render Queue now writes Targa (.tga) image sequences: 24-bit RGB, or 32-bit with straight or… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑26 |
 | <img src="assets/logos/storytold-vectorcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>VectorCraft</b><br><sub><a href="https://github.com/storytold/vectorcraft/pull/4247">#4247</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | saved views completed: all 25 views are now listed in the View menu (only 10 were), Edit Views opens a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑26 |
 | <img src="assets/logos/tauri-apps.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Tauri</b><br><sub><a href="https://github.com/tauri-apps/tauri/pull/16398">#16398</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | tauri dev stopped watching the whole app when .taurignore contained /*. Watch folders are now always… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑25 |
+| <img src="assets/logos/storytold-photocraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>PhotoCraft</b><br><sub><a href="https://github.com/storytold/photocraft/pull/9516">#9516</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Crash-safety: a panic in a command&#x27;s pre-checks or bookkeeping crashed the app; now caught and reported… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑10‑25 |
 
 </details>
 
-<details><summary><b>In Review</b> · 49</summary>
+<details><summary><b>In Review</b> · 48</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -156,7 +157,6 @@
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/10829">#10829</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | PRAGMA data_version, the cheap SQLite way to poll for changes. It moves when another connection or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑26 |
 | <img src="assets/logos/oxc-project.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>oxc</b><br><sub><a href="https://github.com/oxc-project/oxc/pull/28181">#28181</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Parser regression tests: a regex like (/&lt;!-- x --&gt;/) in a module was wrongly read as an HTML comment… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑26 |
 | <img src="assets/logos/storytold-gridcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>GridCraft</b><br><sub><a href="https://github.com/storytold/gridcraft/pull/2642">#2642</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | After saving a CSV, Save in the close dialog asked again forever. It now closes once the file is… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑26 |
-| <img src="assets/logos/storytold-photocraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>PhotoCraft</b><br><sub><a href="https://github.com/storytold/photocraft/pull/9516">#9516</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Crash-safety: a panic in a command&#x27;s pre-checks or bookkeeping crashed the app; now caught and reported… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑25 |
 | <img src="assets/logos/biomejs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Biome</b><br><sub><a href="https://github.com/biomejs/biome/pull/12684">#12684</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | noUselessEmptyExport deleted a meaningful export {} from .d.ts files, leaking private types into the… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑25 |
 | <img src="assets/logos/ggml-org.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>llama.cpp</b><br><sub><a href="https://github.com/ggml-org/llama.cpp/pull/31161">#31161</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Out-of-bounds read in n-gram speculative drafting when the input is shorter than the n-gram size… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑10‑25 |
 
@@ -203,11 +203,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [Shape Size in EffectCraft gets a Constrain Proportions chain](https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions)
 - [DesignCraft now shows where the pages of a spread meet](https://ashokramsi.hashnode.dev/designcraft-spread-spine)
 - [Mouse side buttons (4 and 5) now pan the canvas in FigCraft](https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons)
 - [Why spell check kept turning itself back on in WordCraft](https://ashokramsi.hashnode.dev/wordcraft-spelling-setting)
 - [A missing movie in SoundCraft now shows as offline, and its path stays put](https://ashokramsi.hashnode.dev/soundcraft-missing-movie)
-- [A refused MIDI file still left tracks behind in SoundCraft](https://ashokramsi.hashnode.dev/soundcraft-midi-check)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
