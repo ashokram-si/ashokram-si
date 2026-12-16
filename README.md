@@ -108,7 +108,7 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 49</summary>
+<details><summary><b>In Review</b> · 48</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -127,7 +127,6 @@
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10395">#10395</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Updating a work item, cycle, module, state or label could give it the same external id and source as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10394">#10394</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | File uploads crashed on a size that wasn&#x27;t a number and accepted zero or negative sizes; eight upload… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10392">#10392</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The work item search API and the app&#x27;s entity search crashed on a limit or count that wasn&#x27;t a positive… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
-| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10385">#10385</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | self hosted Plane allowed a fixed 300 static file requests per IP per minute, so normal page loads… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10384">#10384</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Moving work items to another cycle (&quot;Transfer work items&quot;) or converting a draft into a cycle saved… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/meltano.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Meltano</b><br><sub><a href="https://github.com/meltano/meltano/pull/10461">#10461</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | meltano run couldn&#x27;t narrow a pipeline to some streams the way meltano el can; it now takes --select… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/meltano.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Meltano</b><br><sub><a href="https://github.com/meltano/meltano/pull/10460">#10460</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | meltano state merge could take state from only one other state ID; it now merges several at once, in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
@@ -164,10 +163,11 @@
 
 </details>
 
-<details><summary><b>Closed</b> · 10</summary>
+<details><summary><b>Closed</b> · 11</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10385">#10385</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | self hosted Plane allowed a fixed 300 static file requests per IP per minute, so normal page loads… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑24 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11710">#11710</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | CREATE SEQUENCE ... START 1.5 or a value past bigint gave &quot;not supported&quot;; sequence options are now… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11709">#11709</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | In tursopg, a cast to a type that doesn&#x27;t exist (&#x27;q&#x27;::nosuch) gave 0; it now fails with PostgreSQL&#x27;s… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/11708">#11708</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | tursopg read &#x27;\x0aff&#x27;::bytea as the bytes of the text and refused text in a bytea column; bytea now… | <img src="assets/badge-closed.svg" height="22" alt="Closed"> | 2026‑11‑11 |
