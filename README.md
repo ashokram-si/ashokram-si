@@ -12,7 +12,7 @@
 <a href="https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-anicraft.svg" width="32%" alt="AniCraft"></a>
 <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-langgenius-dify.svg" width="32%" alt="Dify"></a>
 <a href="https://github.com/Mintplex-Labs/anything-llm/commits?author=ashokram-si"><img src="assets/tile-mintplex-labs-anything-llm.svg" width="32%" alt="AnythingLLM"></a>
-<a href="https://github.com/storytold/craft-libs/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
+<a href="https://github.com/storytold/craft-libs/graphs/contributors"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
 <a href="https://github.com/usememos/memos/graphs/contributors"><img src="assets/tile-usememos-memos.svg" width="32%" alt="memos"></a>
 <a href="https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-tryghost-ghost.svg" width="32%" alt="Ghost"></a>
 <a href="https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-meltano-meltano.svg" width="32%" alt="Meltano"></a>
@@ -65,11 +65,12 @@
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 
-<details><summary><b>Merged</b> · 35</summary>
+<details><summary><b>Merged</b> · 36</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑30 |
+| <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑28 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6666">#6666</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The upgrade step that rebuilds every memo could skip one when a memo was deleted while it listed them… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6667">#6667</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Inline code written over two lines kept the line break in memo previews and titles; it now reads as a… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6644">#6644</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Memo previews and titles showed markdown escapes and HTML entities as typed (Tom \&amp; Jerry, &amp;amp;); they… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑25 |
@@ -107,7 +108,7 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 48</summary>
+<details><summary><b>In Review</b> · 47</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -120,7 +121,6 @@
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 | <img src="assets/logos/langgenius.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Dify</b><br><sub><a href="https://github.com/langgenius/dify/pull/47490">#47490</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Annotation bulk import read only the first rows of a CSV, so when some rows had an empty question or… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑30 |
-| <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑28 |
 | <img src="assets/logos/TryGhost.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Ghost</b><br><sub><a href="https://github.com/TryGhost/Ghost/pull/33288">#33288</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Signup cards created from HTML (Admin API, imports) lost their disclaimer and showed the subheader in… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑25 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10395">#10395</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Updating a work item, cycle, module, state or label could give it the same external id and source as… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10394">#10394</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | File uploads crashed on a size that wasn&#x27;t a number and accepted zero or negative sizes; eight upload… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑11‑24 |
@@ -203,11 +203,11 @@ I write up my merged pull requests: what broke, why it broke, and how the fix go
 
 **Latest posts**
 
+- [VectorCraft's View menu now reaches all 25 saved views](https://ashokramsi.hashnode.dev/vectorcraft-saved-views)
 - [Shape Size in EffectCraft gets a Constrain Proportions chain](https://ashokramsi.hashnode.dev/effectcraft-constrain-proportions)
 - [DesignCraft now shows where the pages of a spread meet](https://ashokramsi.hashnode.dev/designcraft-spread-spine)
 - [Mouse side buttons (4 and 5) now pan the canvas in FigCraft](https://ashokramsi.hashnode.dev/figcraft-mouse-side-buttons)
 - [Why spell check kept turning itself back on in WordCraft](https://ashokramsi.hashnode.dev/wordcraft-spelling-setting)
-- [A missing movie in SoundCraft now shows as offline, and its path stays put](https://ashokramsi.hashnode.dev/soundcraft-missing-movie)
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-06-m.svg"><img src="assets/h-06.svg" width="100%" alt="06 Security research"></picture>
 
