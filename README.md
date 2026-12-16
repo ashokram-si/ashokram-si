@@ -7,6 +7,7 @@
 <picture><source media="(max-width: 700px)" srcset="assets/h-01-m.svg"><img src="assets/h-01.svg" width="100%" alt="01 Contributor to"></picture>
 
 <p>
+<a href="https://github.com/storytold/wordcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-wordcraft.svg" width="32%" alt="WordCraft"></a>
 <a href="https://github.com/makeplane/plane/graphs/contributors"><img src="assets/tile-makeplane-plane.svg" width="32%" alt="Plane"></a>
 <a href="https://github.com/tursodatabase/turso/commits?author=ashokram-si"><img src="assets/tile-tursodatabase-turso.svg" width="32%" alt="Turso"></a>
 <a href="https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-anicraft.svg" width="32%" alt="AniCraft"></a>
@@ -16,7 +17,6 @@
 <a href="https://github.com/usememos/memos/graphs/contributors"><img src="assets/tile-usememos-memos.svg" width="32%" alt="memos"></a>
 <a href="https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-tryghost-ghost.svg" width="32%" alt="Ghost"></a>
 <a href="https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-meltano-meltano.svg" width="32%" alt="Meltano"></a>
-<a href="https://github.com/storytold/wordcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-wordcraft.svg" width="32%" alt="WordCraft"></a>
 <a href="https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-lightcraft.svg" width="32%" alt="LightCraft"></a>
 <a href="https://github.com/storytold/gridcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-gridcraft.svg" width="32%" alt="GridCraft"></a>
 <a href="https://github.com/biomejs/biome/commits?author=ashokram-si"><img src="assets/tile-biomejs-biome.svg" width="32%" alt="Biome"></a>
@@ -56,6 +56,7 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/11139">#11139</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Read Mode slid back a column at a time as the window repainted, because the reading size was also set… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10619">#10619</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10618">#10618</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | &quot;Mark all as read&quot; in the inbox with Subscribed (or more than one type) selected marked every… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10617">#10617</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
@@ -63,7 +64,6 @@
 | <img src="assets/logos/tursodatabase.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Turso</b><br><sub><a href="https://github.com/tursodatabase/turso/pull/13401">#13401</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A Rust app using Turso crashed with exit code 134 when a query panicked, because dropping its statement… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑08 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/816">#816</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | Alt-click a layer&#x27;s eye, padlock or outline button to hide, lock or outline every other layer at once… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑03 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/803">#803</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | a Lottie export ending in .tgs is written as an animated sticker, after checking every sticker rule… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
-| <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/801">#801</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | video export can now set the quality, a bitrate limit, how often keyframes come, the H.264 profile and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑01 |
 
 <details><summary><b>Merged</b> · 36</summary>
 
@@ -108,10 +108,11 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 47</summary>
+<details><summary><b>In Review</b> · 48</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/11139">#11139</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Read Mode slid back a column at a time as the window repainted, because the reading size was also set… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10619">#10619</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10618">#10618</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | &quot;Mark all as read&quot; in the inbox with Subscribed (or more than one type) selected marked every… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10617">#10617</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
@@ -179,7 +180,7 @@
 
 </details>
 
-<sub>The latest 8 of 93, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 94, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
