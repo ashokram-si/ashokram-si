@@ -7,6 +7,7 @@
 <picture><source media="(max-width: 700px)" srcset="assets/h-01-m.svg"><img src="assets/h-01.svg" width="100%" alt="01 Contributor to"></picture>
 
 <p>
+<a href="https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-lightcraft.svg" width="32%" alt="LightCraft"></a>
 <a href="https://github.com/storytold/anicraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-anicraft.svg" width="32%" alt="AniCraft"></a>
 <a href="https://github.com/storytold/deckcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-deckcraft.svg" width="32%" alt="DeckCraft"></a>
 <a href="https://github.com/storytold/cadcraft/commits?author=ashokram-si"><img src="assets/tile-storytold-cadcraft.svg" width="32%" alt="CADCraft"></a>
@@ -20,7 +21,6 @@
 <a href="https://github.com/usememos/memos/graphs/contributors"><img src="assets/tile-usememos-memos.svg" width="32%" alt="memos"></a>
 <a href="https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-tryghost-ghost.svg" width="32%" alt="Ghost"></a>
 <a href="https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-meltano-meltano.svg" width="32%" alt="Meltano"></a>
-<a href="https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-lightcraft.svg" width="32%" alt="LightCraft"></a>
 <a href="https://github.com/storytold/gridcraft/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-gridcraft.svg" width="32%" alt="GridCraft"></a>
 <a href="https://github.com/biomejs/biome/commits?author=ashokram-si"><img src="assets/tile-biomejs-biome.svg" width="32%" alt="Biome"></a>
 <a href="https://github.com/storytold/craft-launcher/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-storytold-craft-launcher.svg" width="32%" alt="Craft Launcher"></a>
@@ -57,6 +57,7 @@
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-lightcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>LightCraft</b><br><sub><a href="https://github.com/storytold/lightcraft/pull/6017">#6017</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Reduce motion now also turns off the scroll bounce: a trackpad or touch scroll stops at the edge of a… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/929">#929</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A duplicated scene or symbol now plays like the original when it uses layer parenting or bones… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-deckcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>DeckCraft</b><br><sub><a href="https://github.com/storytold/deckcraft/pull/3079">#3079</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | all 22 artistic picture effects, up from 7: pencil sketch, chalk, marker, paint, watercolor, glass… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/926">#926</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | export and publish frames as JPEG, one image or a folder of frames, with a Quality setting; a… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
@@ -64,7 +65,6 @@
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/4275">#4275</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A line break saved from AutoCAD in multiline text (^M^J) came back as a stray &quot;^M&quot; drawn in the text… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <b>qq</b><br><sub><a href="https://github.com/JFryy/qq/pull/127">#127</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Data sent through gron and back came out changed: keys with dots were split into nested objects and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/4217">#4217</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | CADCraft was still built on an older copy of its shared craft-libs code; this moves every craft-libs… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
-| <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/11139">#11139</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Read Mode slid back a column at a time as the window repainted, because the reading size was also set… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
 
 <details><summary><b>Merged</b> · 36</summary>
 
@@ -109,10 +109,11 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 54</summary>
+<details><summary><b>In Review</b> · 55</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-lightcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>LightCraft</b><br><sub><a href="https://github.com/storytold/lightcraft/pull/6017">#6017</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Reduce motion now also turns off the scroll bounce: a trackpad or touch scroll stops at the edge of a… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/929">#929</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A duplicated scene or symbol now plays like the original when it uses layer parenting or bones… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-deckcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>DeckCraft</b><br><sub><a href="https://github.com/storytold/deckcraft/pull/3079">#3079</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | all 22 artistic picture effects, up from 7: pencil sketch, chalk, marker, paint, watercolor, glass… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-anicraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AniCraft</b><br><sub><a href="https://github.com/storytold/anicraft/pull/926">#926</a></sub> | <img src="assets/kind-feature.svg" width="114" height="24" alt="Feature"> | export and publish frames as JPEG, one image or a folder of frames, with a Quality setting; a… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
@@ -188,7 +189,7 @@
 
 </details>
 
-<sub>The latest 8 of 101, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
+<sub>The latest 8 of 102, newest first. Open a status for its full list, or <a href="https://ashokram-si.github.io/#prs">filter and search them all on the site</a>. Every number links to the pull request.</sub>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-04-m.svg"><img src="assets/h-04.svg" width="100%" alt="04 Projects I follow"></picture>
 
