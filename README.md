@@ -17,7 +17,7 @@
 <a href="https://github.com/tursodatabase/turso/commits?author=ashokram-si"><img src="assets/tile-tursodatabase-turso.svg" width="32%" alt="Turso"></a>
 <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-langgenius-dify.svg" width="32%" alt="Dify"></a>
 <a href="https://github.com/Mintplex-Labs/anything-llm/commits?author=ashokram-si"><img src="assets/tile-mintplex-labs-anything-llm.svg" width="32%" alt="AnythingLLM"></a>
-<a href="https://github.com/storytold/craft-libs/graphs/contributors"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
+<a href="https://github.com/storytold/craft-libs/commits?author=ashokram-si"><img src="assets/tile-storytold-craft-libs.svg" width="32%" alt="craft-libs"></a>
 <a href="https://github.com/usememos/memos/graphs/contributors"><img src="assets/tile-usememos-memos.svg" width="32%" alt="memos"></a>
 <a href="https://github.com/TryGhost/Ghost/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-tryghost-ghost.svg" width="32%" alt="Ghost"></a>
 <a href="https://github.com/meltano/meltano/pulls?q=is%3Apr+author%3Aashokram-si"><img src="assets/tile-meltano-meltano.svg" width="32%" alt="Meltano"></a>
@@ -66,10 +66,11 @@
 | <b>qq</b><br><sub><a href="https://github.com/JFryy/qq/pull/127">#127</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Data sent through gron and back came out changed: keys with dots were split into nested objects and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/4217">#4217</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | CADCraft was still built on an older copy of its shared craft-libs code; this moves every craft-libs… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
 
-<details><summary><b>Merged</b> · 36</summary>
+<details><summary><b>Merged</b> · 37</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
+| <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/11139">#11139</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Read Mode slid back a column at a time as the window repainted, because the reading size was also set… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑12‑16 |
 | <img src="assets/logos/Mintplex-Labs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>AnythingLLM</b><br><sub><a href="https://github.com/Mintplex-Labs/anything-llm/pull/7389">#7389</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The document upload API ignored the title, author, description and source sent for a YouTube link… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑30 |
 | <img src="assets/logos/storytold.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>craft-libs</b><br><sub><a href="https://github.com/storytold/craft-libs/pull/4014">#4014</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The shared SVG reader dropped a rectangle&#x27;s rounded corner radii; it now hands them over, resolved as… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑28 |
 | <img src="assets/logos/usememos.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>memos</b><br><sub><a href="https://github.com/usememos/memos/pull/6666">#6666</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The upgrade step that rebuilds every memo could skip one when a memo was deleted while it listed them… | <img src="assets/badge-merged.svg" height="22" alt="Merged"> | 2026‑11‑27 |
@@ -109,7 +110,7 @@
 
 </details>
 
-<details><summary><b>In Review</b> · 55</summary>
+<details><summary><b>In Review</b> · 54</summary>
 
 | Project | Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Contribution | Status | Date |
 |:--|:--|:--|:--|:--|
@@ -121,7 +122,6 @@
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/4275">#4275</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A line break saved from AutoCAD in multiline text (^M^J) came back as a stray &quot;^M&quot; drawn in the text… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <b>qq</b><br><sub><a href="https://github.com/JFryy/qq/pull/127">#127</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Data sent through gron and back came out changed: keys with dots were split into nested objects and… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑17 |
 | <img src="assets/logos/storytold-cadcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>CADCraft</b><br><sub><a href="https://github.com/storytold/cadcraft/pull/4217">#4217</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | CADCraft was still built on an older copy of its shared craft-libs code; this moves every craft-libs… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
-| <img src="assets/logos/storytold-wordcraft.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>WordCraft</b><br><sub><a href="https://github.com/storytold/wordcraft/pull/11139">#11139</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | Read Mode slid back a column at a time as the window repainted, because the reading size was also set… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑16 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10619">#10619</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | A snoozed notification never came back to the inbox after its snooze time and stayed under Snoozed for… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10618">#10618</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | &quot;Mark all as read&quot; in the inbox with Subscribed (or more than one type) selected marked every… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
 | <img src="assets/logos/makeplane.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<b>Plane</b><br><sub><a href="https://github.com/makeplane/plane/pull/10617">#10617</a></sub> | <img src="assets/kind-bug-fix.svg" width="114" height="24" alt="Bug Fix"> | The Favorites sidebar replaced the whole app with an error page when a favorite pointed at something… | <img src="assets/badge-in-review.svg" height="22" alt="In Review"> | 2026‑12‑12 |
